@@ -4,7 +4,11 @@ You are working on agent-bridge, a durable multi-agent post-it board.
 
 ## Rules
 
-- Read `README.md` and `docs/beads-pilot.md` before making changes.
+- Read `README.md`, `docs/beads-pilot.md`, and
+  `docs/beads-operating-model.md` before making changes.
+- Beads is the shared project brain; Agent Hub is the live execution board.
+  One bead is one verifiable outcome. One hub card is one execution attempt
+  and must carry `bead_id` when executing a bead.
 - Keep the broker localhost-first. Do not expose it publicly without auth,
   sender identity, and scope enforcement.
 - Do not commit secrets, tokens, cookies, SQLite databases, logs, or cursor files.
